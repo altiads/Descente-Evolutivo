@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dicenteevolutivo - Desvendando o Conhecimento</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* Cor de fundo principal (quase preto) */
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(13, 17, 23, 0) 0%, #0d1117 100%);
+        }
+        .card {
+            background-color: #161b22; /* Cor dos cards */
+            border: 1px solid #30363d;
+            border-radius: 0.75rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2);
+            border-color: #2f81f7;
+        }
+        .card-content {
+            padding: 1.5rem;
+            flex-grow: 1;
+        }
+        .card-tag {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .tag-desenvolvimento { background-color: #3b82f633; color: #60a5fa; border: 1px solid #3b82f688; }
+        .tag-conhecimento { background-color: #16a34a33; color: #4ade80; border: 1px solid #16a34a88; }
+        .tag-saude-mental { background-color: #c231ef33; color: #d278f8; border: 1px solid #c231ef88; }
+        .tag-aprendizagem { background-color: #ef444433; color: #f87171; border: 1px solid #ef444488; }
+        .tag-filosofia { background-color: #f59e0b33; color: #fbbf24; border: 1px solid #f59e0b88; }
+        
+        .btn-social {
+            transition: transform 0.2s ease;
+        }
+        .btn-social:hover {
+            transform: scale(1.05);
+        }
+        .btn-youtube { background: #FF0000; }
+        .btn-tiktok { background: #000000; }
+
+        .content-section {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 0.75rem;
+            padding: 2rem;
+            margin-top: 4rem;
+        }
+        .testimonial-card {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            height: 100%;
+        }
+    </style>
+</head>
+<body class="text-gray-200">
+
+    <header class="relative text-white text-center py-20 md:py-32 px-4">
+        <div class="absolute inset-0 bg-grid-pattern opacity-10"></div>
+        <div class="relative z-10">
+            <h1 class="text-5xl md:text-7xl font-black mb-4 tracking-tighter">Dicenteevolutivo</h1>
+            <p class="text-xl md:text-2xl text-gray-400 max-w-3xl mx-auto">Desvendando o conhecimento, uma ideia de cada vez.</p>
+        </div>
+        <div class="absolute bottom-0 left-0 w-full h-32 hero-gradient"></div>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8 -mt-16 relative z-10">
+        
+        <section id="guides-menu">
+            <h2 class="text-3xl font-bold text-white mb-8 text-center">Explore Nossos Guias e Infográficos</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <a href="#desenvolvimento-pessoal"><div class="card"><div class="card-content"><span class="card-tag tag-desenvolvimento mb-4">Desenvolvimento Pessoal</span><h3 class="text-2xl font-bold text-white mb-2">Evolua e Cresça</h3><p class="text-gray-400">Ferramentas e insights para o seu crescimento pessoal, produtividade e autoconhecimento.</p></div></div></a>
+                <a href="#ciencia-e-conhecimento-geral"><div class="card"><div class="card-content"><span class="card-tag tag-conhecimento mb-4">Ciência e Conhecimento Geral</span><h3 class="text-2xl font-bold text-white mb-2">Curiosidade Sem Limites</h3><p class="text-gray-400">Descubra fatos fascinantes sobre o universo, a história e as maravilhas do mundo.</p></div></div></a>
+                <a href="#saude-mental-e-comportamento"><div class="card"><div class="card-content"><span class="card-tag tag-saude-mental mb-4">Saúde Mental e Comportamento</span><h3 class="text-2xl font-bold text-white mb-2">Os Mecanismos da Mente</h3><p class="text-gray-400">Explore os conceitos da psicologia, neurociência e o porquê dos nossos comportamentos.</p></div></div></a>
+                <a href="#educacao-e-aprendizagem"><div class="card"><div class="card-content"><span class="card-tag tag-aprendizagem mb-4">Educação e Aprendizagem</span><h3 class="text-2xl font-bold text-white mb-2">Aprenda Melhor</h3><p class="text-gray-400">Técnicas de estudo, dicas de produtividade e métodos para otimizar seu aprendizado.</p></div></div></a>
+                <a href="#filosofia-e-pensamento-critico"><div class="card"><div class="card-content"><span class="card-tag tag-filosofia mb-4">Filosofia e Pensamento Crítico</span><h3 class="text-2xl font-bold text-white mb-2">Questione Tudo</h3><p class="text-gray-400">Explore os conceitos dos grandes pensadores e desenvolva sua capacidade de análise crítica.</p></div></div></a>
+                <a href="/guia-para-pais/"><div class="card"><div class="card-content"><span class="card-tag tag-saude-mental mb-4">Guia Prático</span><h3 class="text-2xl font-bold text-white mb-2">Guia Para Criar Adolescentes</h3><p class="text-gray-400">Um infográfico interativo sobre a ciência da adolescência e estratégias para pais.</p></div></div></a>
+            </div>
+        </section>
+
+        <!-- SECÇÃO DE CONTEÚDO DETALHADO -->
+
+        <section id="desenvolvimento-pessoal" class="content-section">
+            <h2 class="text-4xl font-black mb-4 text-white">Desenvolvimento Pessoal</h2>
+            <p class="text-lg text-gray-400 mb-8">O crescimento pessoal é forjado através da experiência prática e da capacidade de agir de forma independente no mundo. O objetivo é construir a "agência" – a habilidade de fazer escolhas e ver o impacto das suas ações.</p>
+            <h3 class="text-2xl font-bold mb-4 text-white">Pilares do Crescimento</h3>
+            <ul class="list-disc list-inside text-gray-300 space-y-4">
+                <li><strong>Cultivar a Competência através da Ação:</strong> A verdadeira autoconfiança não vem de elogios, mas da conclusão bem-sucedida de tarefas. Assumir responsabilidades reais ensina ética de trabalho, empatia e a noção vital de que contribuímos para uma comunidade.</li>
+                <li><strong>O Poder do Brincar Livre e da Exploração:</strong> O tempo não estruturado é o laboratório do desenvolvimento. É onde a criatividade, a resolução de problemas e a resiliência são treinadas, construindo "antifragilidade" – a capacidade de sair mais forte dos desafios.</li>
+                <li><strong>Estabelecer Limites com Empatia:</strong> A disciplina eficaz não é sobre punição, mas sobre ensinar competências de vida. Envolver-se na criação de regras e entender as consequências lógicas das ações treina o autocontrolo e a responsabilidade.</li>
+            </ul>
+        </section>
+
+        <section id="ciencia-e-conhecimento-geral" class="content-section">
+            <h2 class="text-4xl font-black mb-4 text-white">Ciência e Conhecimento Geral</h2>
+            <p class="text-lg text-gray-400 mb-8">A ciência moderna oferece uma bússola para navegar a complexidade do mundo e de nós mesmos. Em vez de depender de achismos, podemos usar o conhecimento baseado em evidências para tomar melhores decisões e compreender o "porquê" por trás dos fenómenos.</p>
+            <h3 class="text-2xl font-bold mb-4 text-white">Uma Abordagem Científica para a Vida</h3>
+            <ul class="list-disc list-inside text-gray-300 space-y-4">
+                <li><strong>Neurobiologia do Comportamento:</strong> Compreender como o cérebro funciona, especialmente durante fases de grande mudança como a adolescência, desmistifica comportamentos e permite-nos agir de forma mais estratégica e empática.</li>
+                <li><strong>Psicologia Baseada em Evidências:</strong> A investigação em psicologia revela padrões consistentes sobre o que promove o bem-estar. Conceitos como estilos parentais ou a importância da conexão social são conclusões de décadas de estudo.</li>
+                <li><strong>Literacia Mediática e Análise Crítica:</strong> A ciência ensina-nos a avaliar a informação de forma crítica, distinguindo nuances cruciais que se perdem no discurso popular e permitindo-nos formar opiniões informadas em vez de reagir a manchetes.</li>
+            </ul>
+        </section>
+
+        <section id="saude-mental-e-comportamento" class="content-section">
+            <h2 class="text-4xl font-black mb-4 text-white">Saúde Mental e Comportamento</h2>
+            <p class="text-lg text-gray-400 mb-8">A adolescência é um período de grande vulnerabilidade para a saúde mental. Compreender os fatores de risco e de proteção é crucial para criar um ambiente de apoio.</p>
+            <h3 class="text-2xl font-bold mb-4 text-white">Fatores Chave</h3>
+            <ul class="list-disc list-inside text-gray-300 space-y-4">
+                <li><strong>O Antídoto da Conexão:</strong> A ciência é clara: o fator de proteção mais poderoso é a qualidade das relações com a família e os pares. Um ambiente de apoio funciona como um "amortecedor bioquímico" contra o stresse.</li>
+                <li><strong>O Impacto do Mundo Digital:</strong> A migração da vida social para o mundo virtual coincidiu com um aumento acentuado nos problemas de saúde mental, através da privação de sono, da privação social e da comparação constante.</li>
+                <li><strong>Lidando com Pensamentos Difíceis:</strong> Pensamentos intrusivos são normais. O problema não é o pensamento, mas a nossa reação a ele. A abordagem saudável é observar o pensamento sem julgamento e deixá-lo passar.</li>
+            </ul>
+        </section>
+
+        <section id="educacao-e-aprendizagem" class="content-section">
+            <h2 class="text-4xl font-black mb-4 text-white">Educação e Aprendizagem</h2>
+            <p class="text-lg text-gray-400 mb-8">A aprendizagem eficaz na era moderna vai além da memorização. Requer a criação de um ambiente que promova o foco profundo e o desenvolvimento de competências práticas.</p>
+            <h3 class="text-2xl font-bold mb-4 text-white">Estratégias para um Aprendizado Otimizado</h3>
+            <ul class="list-disc list-inside text-gray-300 space-y-4">
+                <li><strong>Combater a Fragmentação da Atenção:</strong> O fluxo constante de notificações prejudica a capacidade de se concentrar profundamente ("deep work"). Criar ambientes de estudo livres de telemóveis é uma estratégia eficaz para melhorar o desempenho.</li>
+                <li><strong>Aprender Fazendo:</strong> A competência é forjada na prática. Envolver-se em responsabilidades e projetos no mundo real ensina mais sobre resolução de problemas e resiliência do que muitas aulas teóricas.</li>
+                <li><strong>O Papel do Sono na Consolidação da Memória:</strong> O sono é uma ferramenta de aprendizagem crítica. É durante o sono que o cérebro consolida o que foi aprendido, transferindo informações da memória de curto prazo para a de longo prazo.</li>
+            </ul>
+        </section>
+
+        <section id="filosofia-e-pensamento-critico" class="content-section">
+            <h2 class="text-4xl font-black mb-4 text-white">Filosofia e Pensamento Crítico</h2>
+            <p class="text-lg text-gray-400 mb-8">O pensamento crítico é a habilidade de analisar informações, questionar premissas e formar julgamentos bem fundamentados. Envolve ser um "treinador metacognitivo" da sua própria mente.</p>
+            <h3 class="text-2xl font-bold mb-4 text-white">Ferramentas para uma Mente Afiada</h3>
+            <ul class="list-disc list-inside text-gray-300 space-y-4">
+                <li><strong>Observar os Próprios Pensamentos:</strong> A competência de observar os seus pensamentos como eventos mentais, em vez de factos absolutos, cria espaço para a escolha e a resposta ponderada.</li>
+                <li><strong>Questionar o "Porquê" por Trás das Regras:</strong> A prática de discutir a lógica por trás de um limite, em vez de o impor arbitrariamente, ensina os jovens a pensar sobre sistemas, consequências e a perspetiva dos outros.</li>
+                <li><strong>Analisar Influências Externas:</strong> O pensamento crítico envolve avaliar as mensagens que recebemos do mundo. Em vez de aceitar uma conclusão superficial, uma mente crítica procura as nuances e as evidências.</li>
+            </ul>
+        </section>
+
+        <section id="testimonials" class="mt-20">
+            <h2 class="text-3xl font-bold text-white mb-8 text-center">O Que a Nossa Comunidade Diz</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="testimonial-card">
+                    <p class="text-gray-300 italic mb-4">"Os vídeos sobre neurociência são incríveis. Finalmente entendi conceitos que pareciam super complicados. A forma como explicam torna tudo mais claro e aplicável no dia a dia."</p>
+                    <p class="font-bold text-white">- Juliana M.</p>
+                    <p class="text-sm text-gray-500">Espectadora do YouTube</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="text-gray-300 italic mb-4">"Sou estudante de psicologia e uso os vídeos do canal como complemento para os meus estudos. A qualidade da pesquisa e a clareza da apresentação são de nível profissional. Recomendo muito!"</p>
+                    <p class="font-bold text-white">- Carlos S.</p>
+                    <p class="text-sm text-gray-500">Estudante Universitário</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="text-gray-300 italic mb-4">"O conteúdo sobre filosofia e pensamento crítico mudou a minha forma de ver o mundo. Aprendi a questionar mais e a pensar de forma mais estruturada. Um trabalho fantástico e necessário."</p>
+                    <p class="font-bold text-white">- Beatriz L.</p>
+                    <p class="text-sm text-gray-500">Entusiasta do Conhecimento</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="add-testimonial" class="mt-20">
+            <div class="testimonial-card max-w-3xl mx-auto">
+                <h2 class="text-3xl font-bold text-white mb-6 text-center">Partilhe a Sua Experiência</h2>
+                <form name="depoimentos" method="POST" data-netlify="true">
+                    <div class="mb-4">
+                        <label for="name" class="block mb-2 text-sm font-medium text-gray-300">O seu Nome</label>
+                        <input type="text" id="name" name="name" required class="bg-gray-900 border border-gray-600 text-white text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" placeholder="Ex: João S.">
+                    </div>
+                    <div class="mb-4">
+                        <label for="identificacao" class="block mb-2 text-sm font-medium text-gray-300">Como você se identifica?</label>
+                        <select id="identificacao" name="identificacao" required class="bg-gray-900 border border-gray-600 text-white text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5">
+                            <option value="" disabled selected>Selecione uma opção...</option>
+                            <option value="Espectador(a) do YouTube">Espectador(a) do YouTube</option>
+                            <option value="Estudante Universitário">Estudante Universitário</option>
+                            <option value="Entusiasta do Conhecimento">Entusiasta do Conhecimento</option>
+                            <option value="Outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="mb-6">
+                        <label for="message" class="block mb-2 text-sm font-medium text-gray-300">A sua Mensagem</label>
+                        <textarea id="message" name="message" rows="4" required class="bg-gray-900 border border-gray-600 text-white text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5" placeholder="Conte-nos como os vídeos o ajudaram..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-800 font-medium rounded-lg text-sm px-5 py-2.5 text-center">Enviar Depoimento</button>
+                </form>
+            </div>
+        </section>
+
+        <section id="cta" class="text-center bg-gray-900/50 border border-gray-700 rounded-lg py-12 px-6 mt-20">
+            <h2 class="text-3xl font-bold text-white mb-4">Encontre-nos nas Redes Sociais</h2>
+            <p class="text-gray-400 max-w-2xl mx-auto mb-8">O nosso conteúdo principal está no YouTube, com mais insights e vídeos curtos no TikTok. Siga-nos para não perder nada!</p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://www.youtube.com/@discenteevolutivo" target="_blank" class="btn-social btn-youtube inline-flex items-center justify-center text-white font-bold py-3 px-6 rounded-lg text-lg w-full sm:w-auto">
+                    <svg class="w-6 h-6 mr-3" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M19.812 5.418c.861.23 1.538.907 1.768 1.768C21.998 8.78 22 12 22 12s0 3.22-.42 4.814a2.506 2.506 0 0 1-1.768 1.768c-1.594.42-7.814.42-7.814.42s-6.22 0-7.814-.42a2.506 2.506 0 0 1-1.768-1.768C2 15.22 2 12 2 12s0-3.22.42-4.814a2.506 2.506 0 0 1 1.768-1.768C5.78 5.002 12 5 12 5s6.22 0 7.812.418ZM9.545 15.568V8.432L15.818 12 9.545 15.568Z" clip-rule="evenodd" /></svg>
+                    Visitar o YouTube
+                </a>
+                <a href="https://www.tiktok.com/@discente_evolutivo" target="_blank" class="btn-social btn-tiktok inline-flex items-center justify-center text-white font-bold py-3 px-6 rounded-lg text-lg w-full sm:w-auto border border-gray-600">
+                    <svg class="w-6 h-6 mr-3" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-2.43.03-4.83-.95-6.43-2.98-1.6-2.03-2.1-4.78-1.39-7.18.71-2.4 2.55-4.32 4.78-5.52 2.4-1.29 5.09-1.68 7.7-1.15.02-1.59-.01-3.18-.01-4.75-.01-1.58.48-3.13 1.48-4.35.91-1.12 2.24-1.86 3.58-2.12.17-.01.34-.01.51-.01h.01z" /></svg>
+                    Seguir no TikTok
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center p-8 mt-12 border-t border-gray-800">
+        <p class="text-gray-500">&copy; 2024 Dicenteevolutivo. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
